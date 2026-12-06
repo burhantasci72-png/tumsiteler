@@ -1,18 +1,18 @@
 {
- "generated_at": "05.12.2026 20:43:55",
- "scraped": 2236,
- "verified": 173,
- "published": 90,
+ "generated_at": "06.12.2026 01:56:58",
+ "scraped": 2148,
+ "verified": 215,
+ "published": 119,
  "families": {
   "seeds": "74 girdi",
   "topluluk": "2042 girdi",
-  "netspor": "1/3 sunucu aktif",
   "mahsun": "m3u8 0/18 (https://mahsunsports.com)",
-  "xsport": "https://www.xsportv-de596bbe2f.xyz",
+  "netspor": "1/3 sunucu aktif",
   "atom": "guncel-adres: https://atomsportv520.top | aday: 19/19",
   "andro": "1/2 sunucu aktif",
+  "netspor-kayit": "218",
   "taraftarium24": "domain-bulunamadi",
-  "netspor-kayit": "306",
+  "xsport": "https://www.xsportv-de596bbe2f.xyz",
   "selcuk": "yayin-yok",
   "kulisbet": "m3u8 28/28 (https://kulistvnew13.com)",
   "inadina": "m3u8 28/28 (https://royaltv40.com)",
@@ -21,7 +21,7 @@
  "by_source": {
   "andro": {
    "total": 20,
-   "ok": 15
+   "ok": 19
   },
   "atom": {
    "total": 38,
@@ -36,8 +36,8 @@
    "ok": 0
   },
   "netspor": {
-   "total": 306,
-   "ok": 93
+   "total": 218,
+   "ok": 120
   },
   "seeds": {
    "total": 55,
@@ -49,31 +49,27 @@
   },
   "topluluk": {
    "total": 1734,
-   "ok": 65
+   "ok": 76
   }
  },
  "failure_reasons": {
-  "not-a-stream": 675,
-  "network-error": 334,
-  "http-403": 301,
-  "http-502": 240,
-  "http-404": 201,
-  "http-429": 95,
-  "http-401": 62,
-  "not-hls": 56,
+  "http-403": 600,
+  "http-503": 487,
+  "not-a-stream": 242,
+  "network-error": 155,
+  "http-404": 98,
+  "http-429": 96,
+  "http-502": 83,
+  "not-hls": 83,
+  "http-401": 41,
   "http-500": 38,
-  "http-503": 27,
-  "segment-http-403": 18,
-  "segment-error": 7,
-  "segment-http-404": 7,
+  "segment-http-403": 8,
   "segment-http-401": 1,
   "http-406": 1
  },
  "by_source_status": {
   "andro": {
-   "segment-http-403": 3,
-   "segment-error": 1,
-   "segment-http-404": 1
+   "segment-http-403": 1
   },
   "atom": {
    "http-500": 38
@@ -85,30 +81,26 @@
    "not-hls": 28
   },
   "netspor": {
-   "http-404": 192,
-   "segment-http-403": 9,
-   "segment-http-404": 4,
-   "segment-error": 4,
+   "http-404": 89,
+   "segment-http-403": 5,
    "http-503": 4
   },
   "seeds": {
    "network-error": 55
   },
   "taraftarium": {
-   "network-error": 27
+   "not-hls": 27
   },
   "topluluk": {
-   "not-a-stream": 675,
-   "http-403": 301,
-   "network-error": 252,
-   "http-502": 240,
-   "http-429": 95,
-   "http-401": 62,
-   "http-503": 23,
+   "http-403": 600,
+   "http-503": 483,
+   "not-a-stream": 242,
+   "network-error": 100,
+   "http-429": 96,
+   "http-502": 83,
+   "http-401": 41,
    "http-404": 9,
-   "segment-http-403": 6,
-   "segment-error": 2,
-   "segment-http-404": 2,
+   "segment-http-403": 2,
    "segment-http-401": 1,
    "http-406": 1
   }
