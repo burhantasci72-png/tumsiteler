@@ -1,8 +1,8 @@
 {
- "generated_at": "20.12.2026 12:56:02",
- "scraped": 2308,
- "verified": 217,
- "published": 122,
+ "generated_at": "20.12.2026 17:32:34",
+ "scraped": 2380,
+ "verified": 176,
+ "published": 84,
  "families": {
   "seeds": "74 girdi",
   "topluluk": "2058 girdi",
@@ -10,8 +10,8 @@
   "netspor": "1/3 sunucu aktif",
   "atom": "guncel-adres: https://atomsportv520.top | aday: 19/19",
   "taraftarium24": "domain-bulunamadi",
+  "netspor-kayit": "436",
   "xsport": "domain-bulunamadi",
-  "netspor-kayit": "364",
   "andro": "1/2 sunucu aktif",
   "kulisbet": "m3u8 28/28 (https://kulistvnew13.com)",
   "inadina": "m3u8 28/28 (https://royaltv41.com)",
@@ -36,8 +36,8 @@
    "ok": 0
   },
   "netspor": {
-   "total": 364,
-   "ok": 119
+   "total": 436,
+   "ok": 81
   },
   "seeds": {
    "total": 55,
@@ -49,23 +49,23 @@
   },
   "topluluk": {
    "total": 1748,
-   "ok": 79
+   "ok": 76
   }
  },
  "failure_reasons": {
-  "not-a-stream": 785,
-  "http-403": 407,
-  "network-error": 354,
-  "http-404": 284,
-  "http-502": 99,
+  "not-a-stream": 733,
+  "http-403": 437,
+  "http-404": 385,
+  "network-error": 332,
+  "http-502": 146,
   "not-hls": 56,
-  "http-401": 44,
+  "http-401": 43,
   "http-500": 38,
-  "http-503": 9,
+  "http-503": 18,
   "segment-error": 5,
   "segment-http-403": 4,
-  "segment-http-404": 4,
-  "segment-http-401": 1,
+  "segment-http-401": 3,
+  "segment-http-404": 3,
   "http-406": 1
  },
  "by_source_status": {
@@ -82,11 +82,11 @@
    "not-hls": 28
   },
   "netspor": {
-   "http-404": 234,
-   "segment-http-404": 3,
+   "http-404": 345,
    "http-503": 3,
    "segment-http-403": 3,
-   "segment-error": 2
+   "segment-error": 2,
+   "segment-http-404": 2
   },
   "seeds": {
    "network-error": 55
@@ -95,15 +95,15 @@
    "http-404": 27
   },
   "topluluk": {
-   "not-a-stream": 785,
-   "http-403": 407,
-   "network-error": 299,
-   "http-502": 99,
-   "http-401": 44,
-   "http-404": 23,
-   "http-503": 6,
+   "not-a-stream": 733,
+   "http-403": 437,
+   "network-error": 277,
+   "http-502": 146,
+   "http-401": 43,
+   "http-503": 15,
+   "http-404": 13,
+   "segment-http-401": 3,
    "segment-error": 2,
-   "segment-http-401": 1,
    "segment-http-403": 1,
    "segment-http-404": 1,
    "http-406": 1
