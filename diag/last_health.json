@@ -1,17 +1,17 @@
 {
- "generated_at": "19.12.2026 22:23:21",
- "scraped": 2197,
- "verified": 210,
- "published": 120,
+ "generated_at": "20.12.2026 01:11:49",
+ "scraped": 2146,
+ "verified": 215,
+ "published": 119,
  "families": {
   "seeds": "74 girdi",
   "topluluk": "2058 girdi",
-  "mahsun": "m3u8 0/18 (https://mahsunsports.com)",
   "netspor": "1/3 sunucu aktif",
+  "mahsun": "m3u8 0/18 (https://mahsunsports.com)",
   "atom": "guncel-adres: https://atomsportv520.top | aday: 19/19",
   "taraftarium24": "domain-bulunamadi",
-  "netspor-kayit": "253",
   "andro": "1/2 sunucu aktif",
+  "netspor-kayit": "202",
   "xsport": "domain-bulunamadi",
   "pasizle": "m3u8 0/28 (https://golvar559.sbs)",
   "kulisbet": "m3u8 28/28 (https://kulistvnew13.com)",
@@ -36,8 +36,8 @@
    "ok": 0
   },
   "netspor": {
-   "total": 253,
-   "ok": 120
+   "total": 202,
+   "ok": 116
   },
   "seeds": {
    "total": 55,
@@ -49,20 +49,20 @@
   },
   "topluluk": {
    "total": 1748,
-   "ok": 71
+   "ok": 80
   }
  },
  "failure_reasons": {
-  "not-a-stream": 624,
-  "http-403": 476,
-  "network-error": 308,
-  "http-502": 171,
-  "http-404": 165,
-  "http-503": 79,
+  "not-a-stream": 654,
+  "http-403": 456,
+  "network-error": 345,
+  "http-502": 161,
+  "http-404": 114,
   "not-hls": 56,
-  "http-401": 51,
+  "http-401": 53,
+  "http-503": 41,
   "http-500": 38,
-  "segment-error": 11,
+  "segment-error": 5,
   "segment-http-403": 4,
   "segment-http-404": 2,
   "segment-http-401": 1,
@@ -82,7 +82,7 @@
    "not-hls": 28
   },
   "netspor": {
-   "http-404": 124,
+   "http-404": 77,
    "http-503": 3,
    "segment-http-403": 3,
    "segment-error": 2,
@@ -95,14 +95,14 @@
    "http-404": 27
   },
   "topluluk": {
-   "not-a-stream": 624,
-   "http-403": 476,
-   "network-error": 253,
-   "http-502": 171,
-   "http-503": 76,
-   "http-401": 51,
-   "http-404": 14,
-   "segment-error": 8,
+   "not-a-stream": 654,
+   "http-403": 456,
+   "network-error": 290,
+   "http-502": 161,
+   "http-401": 53,
+   "http-503": 38,
+   "http-404": 10,
+   "segment-error": 2,
    "segment-http-401": 1,
    "segment-http-403": 1,
    "segment-http-404": 1,
