@@ -1,27 +1,27 @@
 {
- "generated_at": "27.12.2026 22:41:31",
- "scraped": 497,
- "verified": 56,
- "published": 56,
+ "generated_at": "28.12.2026 02:28:14",
+ "scraped": 2049,
+ "verified": 116,
+ "published": 70,
  "families": {
-  "topluluk": "197 girdi",
   "seeds": "74 girdi",
+  "topluluk": "2058 girdi",
   "mahsun": "m3u8 0/18 (https://mahsunsports.xyz/canli)",
-  "atom": "hasat: https://atomsportv521.top | aday: 19/19",
   "netspor": "1/3 sunucu aktif",
   "andro": "1/2 sunucu aktif",
-  "taraftarium24": "domain-bulunamadi",
-  "netspor-kayit": "104",
+  "netspor-kayit": "105",
+  "atom": "hasat: https://atomsportv521.top | aday: 19/19",
   "xsport": "domain-bulunamadi",
-  "pasizle": "m3u8 0/28 (https://golvar559.sbs)",
+  "taraftarium24": "domain-bulunamadi",
   "kulisbet": "m3u8 28/28 (https://kulistvnew13.com)",
   "inadina": "m3u8 28/28 (https://royaltv42.com)",
+  "pasizle": "m3u8 0/28 (https://golvar559.sbs)",
   "selcuk": "yayin-yok"
  },
  "by_source": {
   "andro": {
    "total": 20,
-   "ok": 15
+   "ok": 14
   },
   "atom": {
    "total": 38,
@@ -36,8 +36,8 @@
    "ok": 0
   },
   "netspor": {
-   "total": 104,
-   "ok": 41
+   "total": 105,
+   "ok": 36
   },
   "seeds": {
    "total": 55,
@@ -48,25 +48,30 @@
    "ok": 0
   },
   "topluluk": {
-   "total": 197,
-   "ok": 0
+   "total": 1748,
+   "ok": 66
   }
  },
  "failure_reasons": {
-  "http-429": 117,
-  "network-error": 85,
-  "http-404": 76,
-  "not-hls": 56,
-  "http-401": 47,
+  "http-403": 540,
+  "http-503": 444,
+  "not-a-stream": 314,
+  "network-error": 156,
+  "http-429": 111,
+  "http-502": 102,
+  "http-404": 89,
+  "not-hls": 57,
+  "http-401": 43,
   "http-500": 38,
-  "segment-http-404": 8,
-  "http-503": 6,
-  "segment-error": 5,
-  "segment-http-403": 3
+  "segment-http-404": 24,
+  "segment-error": 9,
+  "segment-http-403": 4,
+  "segment-http-401": 1,
+  "segment-empty": 1
  },
  "by_source_status": {
   "andro": {
-   "segment-http-404": 3,
+   "segment-http-404": 4,
    "segment-error": 2
   },
   "atom": {
@@ -79,8 +84,8 @@
    "not-hls": 28
   },
   "netspor": {
-   "http-404": 49,
-   "segment-http-404": 5,
+   "http-404": 50,
+   "segment-http-404": 10,
    "segment-error": 3,
    "http-503": 3,
    "segment-http-403": 3
@@ -92,10 +97,20 @@
    "http-404": 27
   },
   "topluluk": {
-   "http-429": 117,
-   "http-401": 47,
-   "network-error": 30,
-   "http-503": 3
+   "http-403": 540,
+   "http-503": 441,
+   "not-a-stream": 314,
+   "http-429": 111,
+   "http-502": 102,
+   "network-error": 101,
+   "http-401": 43,
+   "http-404": 12,
+   "segment-http-404": 10,
+   "segment-error": 4,
+   "not-hls": 1,
+   "segment-http-401": 1,
+   "segment-empty": 1,
+   "segment-http-403": 1
   }
  }
 }

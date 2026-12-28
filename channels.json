@@ -1,41 +1,49 @@
 ﻿{
- "generated_at": "27.12.2026 22:41:31",
+ "generated_at": "28.12.2026 02:28:14",
  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
  "categories": [
   "BEIN SPORTS",
   "S SPORT",
   "TİVİBU SPOR",
+  "TRT SPOR",
   "TABİİ SPOR",
   "DİĞER SPOR KANALLARI"
  ],
  "proxy": "",
- "count": 56,
- "verified": 56,
+ "count": 70,
+ "verified": 70,
  "channels": [
   {
    "key": "beinsports1",
    "name": "beIN Sports 1",
    "group": "BEIN SPORTS",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "andro",
+   "logo": "https://r.resimlink.com/5Y8y9AQ1iJ.jpg",
+   "referrer": "",
+   "source": "topluluk",
    "verified": true,
    "status": "ok",
-   "latency_ms": 381,
+   "latency_ms": 278,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivebs1.m3u8",
-   "user_agent": "",
-   "backups": []
+   "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)",
+   "backups": [
+    {
+     "url": "http://92.5.166.217:8087/bs1hd",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)"
+    }
+   ]
   },
   {
    "key": "beinsports2",
    "name": "beIN Sports 2",
    "group": "BEIN SPORTS",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "andro",
+   "logo": "https://r.resimlink.com/utFGSwE0dc4.jpg",
+   "referrer": "",
+   "source": "topluluk",
    "verified": true,
    "status": "ok",
-   "latency_ms": 393,
+   "latency_ms": 270,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivebs2.m3u8",
    "user_agent": "",
    "backups": []
@@ -44,12 +52,12 @@
    "key": "beinsports4",
    "name": "beIN Sports 4",
    "group": "BEIN SPORTS",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "andro",
+   "logo": "https://r.resimlink.com/c5yLbRZ.jpg",
+   "referrer": "",
+   "source": "topluluk",
    "verified": true,
    "status": "ok",
-   "latency_ms": 453,
+   "latency_ms": 268,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8",
    "user_agent": "",
    "backups": []
@@ -58,97 +66,240 @@
    "key": "beinsports5",
    "name": "beIN Sports 5",
    "group": "BEIN SPORTS",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "andro",
+   "logo": "https://r.resimlink.com/Ltlrm.jpg",
+   "referrer": "",
+   "source": "topluluk",
    "verified": true,
    "status": "ok",
-   "latency_ms": 431,
+   "latency_ms": 250,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivebs5.m3u8",
    "user_agent": "",
    "backups": []
   },
   {
+   "key": "raw:beinsports4k",
+   "name": "BeIN Sports 4K",
+   "group": "BEIN SPORTS",
+   "logo": "https://r.resimlink.com/5Y8y9AQ1iJ.jpg",
+   "referrer": "https://www.atomsportv520.top",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 524,
+   "url": "https://one.mariuannastluisborg.autos/hls/bs1/index.m3u8",
+   "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)",
+   "backups": []
+  },
+  {
+   "key": "raw:webbeinsports",
+   "name": "WeB BeIN Sports++",
+   "group": "BEIN SPORTS",
+   "logo": "https://r.resimlink.com/5Y8y9AQ1iJ.jpg",
+   "referrer": "",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 269,
+   "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivebiraz1.m3u8",
+   "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)",
+   "backups": []
+  },
+  {
+   "key": "ssportplus",
+   "name": "S Sport Plus",
+   "group": "S SPORT",
+   "logo": "https://i0.wp.com/resim.yayins.com/spor/ssport-1.png",
+   "referrer": "",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 244,
+   "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8",
+   "user_agent": "",
+   "backups": [
+    {
+     "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivess2.m3u8",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": ""
+    }
+   ]
+  },
+  {
    "key": "ssport1",
    "name": "S Sport 1",
    "group": "S SPORT",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "andro",
+   "logo": "https://i0.wp.com/resim.yayins.com/spor/ssport-1.png",
+   "referrer": "",
+   "source": "topluluk",
    "verified": true,
    "status": "ok",
-   "latency_ms": 276,
+   "latency_ms": 261,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8",
-   "user_agent": "",
+   "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)",
    "backups": []
   },
   {
    "key": "ssport2",
    "name": "S Sport 2",
    "group": "S SPORT",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "andro",
+   "logo": "https://i0.wp.com/resim.yayins.com/spor/ssport-2.png",
+   "referrer": "",
+   "source": "topluluk",
    "verified": true,
    "status": "ok",
-   "latency_ms": 430,
+   "latency_ms": 264,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivess2.m3u8",
-   "user_agent": "",
+   "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)",
    "backups": []
   },
   {
    "key": "tivibuspor1",
    "name": "Tivibu Spor 1",
    "group": "TİVİBU SPOR",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "andro",
+   "logo": "https://i0.wp.com/resim.yayins.com/spor/tivibu2.png",
+   "referrer": "https://trgoals1537.xyz/",
+   "source": "topluluk",
    "verified": true,
    "status": "ok",
-   "latency_ms": 441,
-   "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivets1.m3u8",
+   "latency_ms": 119,
+   "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivets2.m3u8",
    "user_agent": "",
-   "backups": []
+   "backups": [
+    {
+     "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivets4.m3u8",
+     "referrer": "https://trgoals1537.xyz/",
+     "source": "topluluk",
+     "user_agent": ""
+    },
+    {
+     "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivets1.m3u8",
+     "referrer": "https://trgoals1537.xyz",
+     "source": "topluluk",
+     "user_agent": ""
+    },
+    {
+     "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivets.m3u8",
+     "referrer": "https://trgoals1537.xyz/",
+     "source": "topluluk",
+     "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)"
+    }
+   ]
   },
   {
    "key": "tivibuspor2",
    "name": "Tivibu Spor 2",
    "group": "TİVİBU SPOR",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "andro",
+   "logo": "https://i0.wp.com/resim.yayins.com/ek1/tivibu2.png",
+   "referrer": "",
+   "source": "topluluk",
    "verified": true,
    "status": "ok",
-   "latency_ms": 426,
+   "latency_ms": 269,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivets2.m3u8",
-   "user_agent": "",
+   "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)",
    "backups": []
   },
   {
    "key": "tivibuspor4",
    "name": "Tivibu Spor 4",
    "group": "TİVİBU SPOR",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "andro",
+   "logo": "https://i0.wp.com/resim.yayins.com/ek1/tivibu4.png",
+   "referrer": "",
+   "source": "topluluk",
    "verified": true,
    "status": "ok",
-   "latency_ms": 403,
+   "latency_ms": 264,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivets4.m3u8",
+   "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)",
+   "backups": []
+  },
+  {
+   "key": "trtsporyldz",
+   "name": "TRT Spor Yıldız",
+   "group": "TRT SPOR",
+   "logo": "https://i.imgur.com/TKThpim.png",
+   "referrer": "",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok-master",
+   "latency_ms": 196,
+   "url": "http://176.65.153.35:6001/play/a01x/index.m3u8",
    "user_agent": "",
    "backups": []
   },
   {
-   "key": "tabiispor2",
-   "name": "Tabii Spor 2",
-   "group": "TABİİ SPOR",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "andro",
+   "key": "trtspor",
+   "name": "TRT Spor",
+   "group": "TRT SPOR",
+   "logo": "https://i.imgur.com/krwgu8g.png",
+   "referrer": "https://trgoals1537.xyz/",
+   "source": "topluluk",
    "verified": true,
    "status": "ok",
-   "latency_ms": 384,
-   "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivetb2.m3u8",
+   "latency_ms": 216,
+   "url": "http://92.5.166.217:8087/trtspor",
+   "user_agent": "",
+   "backups": []
+  },
+  {
+   "key": "trt1",
+   "name": "TRT 1",
+   "group": "TRT SPOR",
+   "logo": "https://www.lyngsat-logo.com/logo/tv/tt/trt1.png",
+   "referrer": "",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 218,
+   "url": "http://89.187.191.41/TRT-1-HD-TR/tracks-v1a1/mono.ts.m3u8",
+   "user_agent": "",
+   "backups": [
+    {
+     "url": "http://92.5.166.217:8087/trt1",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": ""
+    },
+    {
+     "url": "http://telif-atma-deathless-siker-adami-free-yayin.mywire.org/redom/packet/1.m3u8?v=aHR0cHM6Ly93d3cub2hhLnRvL29oYS10di9wbGF5LzIzNDY5MjQ1NDFhNjY1Y2UyYjAyMGE=",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": "salam"
+    },
+    {
+     "url": "http://telif-atma-deathless-siker-adami-free-yayin.mywire.org/redom/packet/1.m3u8?v=aHR0cHM6Ly93d3cub2hhLnRvL29oYS10di9wbGF5LzE5NDM3MzExMmQ2YWE5NjJlNDg3Ng==",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": "salam"
+    }
+   ]
+  },
+  {
+   "key": "tabiispor6",
+   "name": "Tabii Spor 6",
+   "group": "TABİİ SPOR",
+   "logo": "https://i0.wp.com/resim.yayins.com/spor/tabii6.png",
+   "referrer": "",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 213,
+   "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivetb6.m3u8",
+   "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)",
+   "backups": []
+  },
+  {
+   "key": "tabiispor",
+   "name": "Tabii Spor",
+   "group": "TABİİ SPOR",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Tabii_logo.svg/1024px-Tabii_logo.svg.png",
+   "referrer": "",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 770,
+   "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8",
    "user_agent": "",
    "backups": []
   },
@@ -156,27 +307,55 @@
    "key": "smartspor1",
    "name": "Smart Spor 1",
    "group": "DİĞER SPOR KANALLARI",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "andro",
+   "logo": "https://i0.wp.com/resim.yayins.com/spor/smartspor.png",
+   "referrer": "",
+   "source": "topluluk",
    "verified": true,
    "status": "ok",
-   "latency_ms": 406,
+   "latency_ms": 288,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivesm1.m3u8",
-   "user_agent": "",
+   "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)",
    "backups": []
   },
   {
    "key": "smartspor2",
    "name": "Smart Spor 2",
    "group": "DİĞER SPOR KANALLARI",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "andro",
+   "logo": "https://i0.wp.com/resim.yayins.com/spor/smartspor2.png",
+   "referrer": "",
+   "source": "topluluk",
    "verified": true,
    "status": "ok",
-   "latency_ms": 391,
+   "latency_ms": 270,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivesm2.m3u8",
+   "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)",
+   "backups": []
+  },
+  {
+   "key": "saransports1",
+   "name": "Saran Sports 1",
+   "group": "DİĞER SPOR KANALLARI",
+   "logo": "https://i0.wp.com/resim.yayins.com/spor/ssport-1.png",
+   "referrer": "https://trgoals1537.xyz",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 124,
+   "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8",
+   "user_agent": "",
+   "backups": []
+  },
+  {
+   "key": "saransports2",
+   "name": "Saran Sports 2",
+   "group": "DİĞER SPOR KANALLARI",
+   "logo": "https://i0.wp.com/resim.yayins.com/spor/ssport-2.png",
+   "referrer": "https://trgoals1537.xyz",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 152,
+   "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivess2.m3u8",
    "user_agent": "",
    "backups": []
   },
@@ -184,12 +363,12 @@
    "key": "eurosport1",
    "name": "Eurosport 1",
    "group": "DİĞER SPOR KANALLARI",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "andro",
+   "logo": "http://epg.it999.ru/img/3885.png",
+   "referrer": "",
+   "source": "topluluk",
    "verified": true,
    "status": "ok",
-   "latency_ms": 383,
+   "latency_ms": 276,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivees1.m3u8",
    "user_agent": "",
    "backups": []
@@ -198,28 +377,195 @@
    "key": "eurosport2",
    "name": "Eurosport 2",
    "group": "DİĞER SPOR KANALLARI",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "andro",
+   "logo": "http://epg.it999.ru/img/3886.png",
+   "referrer": "",
+   "source": "topluluk",
    "verified": true,
    "status": "ok",
-   "latency_ms": 390,
+   "latency_ms": 277,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivees2.m3u8",
    "user_agent": "",
    "backups": []
   },
   {
+   "key": "aspor",
+   "name": "A Spor",
+   "group": "DİĞER SPOR KANALLARI",
+   "logo": "https://i.imgur.com/NYeAXXj.png",
+   "referrer": "",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 270,
+   "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveas.m3u8",
+   "user_agent": "",
+   "backups": [
+    {
+     "url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": ""
+    },
+    {
+     "url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_1080p.m3u8",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": ""
+    }
+   ]
+  },
+  {
+   "key": "tv85",
+   "name": "TV 8.5",
+   "group": "DİĞER SPOR KANALLARI",
+   "logo": "https://www.lyngsat-logo.com/logo/tv/tt/tv85_tr.png",
+   "referrer": "",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 1341,
+   "url": "https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk_1080p.m3u8",
+   "user_agent": "",
+   "backups": [
+    {
+     "url": "http://92.5.166.217:8087/tv85",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": ""
+    },
+    {
+     "url": "http://telif-atma-deathless-siker-adami-free-yayin.mywire.org/redom/packet/1.m3u8?v=aHR0cHM6Ly93d3cub2hhLnRvL29oYS10di9wbGF5LzI0MTIyMDU5MzdiN2FjMzRlMmZiMTc=",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": "salam"
+    },
+    {
+     "url": "http://telif-atma-deathless-siker-adami-free-yayin.mywire.org/redom/packet/1.m3u8?v=aHR0cHM6Ly93d3cub2hhLnRvL29oYS10di9wbGF5LzE5MDgyNjU4MTYxNTZmNzFkNGRhZGE=",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": "salam"
+    }
+   ]
+  },
+  {
+   "key": "tv8",
+   "name": "TV 8",
+   "group": "DİĞER SPOR KANALLARI",
+   "logo": "https://www.lyngsat-logo.com/logo/tv/tt/tv8_tr.png",
+   "referrer": "",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 200,
+   "url": "http://89.187.191.41/TV8-HD-TR/tracks-v1a1/mono.ts.m3u8",
+   "user_agent": "",
+   "backups": [
+    {
+     "url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/DM5Z5ZG799WVM2/6897/index.m3u8",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": ""
+    },
+    {
+     "url": "http://telif-atma-deathless-siker-adami-free-yayin.mywire.org/redom/packet/1.m3u8?v=aHR0cHM6Ly93d3cub2hhLnRvL29oYS10di9wbGF5LzE2NjI1NjIwMzQwNmJlOWYyNmU0YjA=",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": "salam"
+    },
+    {
+     "url": "https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_1080p.m3u8",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": ""
+    },
+    {
+     "url": "http://telif-atma-deathless-siker-adami-free-yayin.mywire.org/redom/packet/1.m3u8?v=aHR0cHM6Ly93d3cub2hhLnRvL29oYS10di9wbGF5LzMyOTgwMjYyNzBiYWFjYzQwYTc5OTA=",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": "salam"
+    }
+   ]
+  },
+  {
    "key": "exxen",
    "name": "Exxen",
    "group": "DİĞER SPOR KANALLARI",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "andro",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/d/db/Exxen.png",
+   "referrer": "",
+   "source": "topluluk",
    "verified": true,
    "status": "ok",
-   "latency_ms": 345,
-   "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveexn1.m3u8",
+   "latency_ms": 224,
+   "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveexn3.m3u8",
    "user_agent": "",
+   "backups": [
+    {
+     "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveexn1.m3u8",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": ""
+    },
+    {
+     "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveexn2.m3u8",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": ""
+    },
+    {
+     "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveexn4.m3u8",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": ""
+    }
+   ]
+  },
+  {
+   "key": "htspor",
+   "name": "HT Spor",
+   "group": "DİĞER SPOR KANALLARI",
+   "logo": "https://i.hizliresim.com/qk8hffs.png",
+   "referrer": "",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 628,
+   "url": "https://ciner.daioncdn.net/ht-spor/ht-spor_720p.m3u8?ex=0&sid=7vcjas3k9dur&app=d5539841-018b-48b4-80fe-8bac2ffc3d5e&ce=2",
+   "user_agent": "",
+   "backups": [
+    {
+     "url": "https://ciner.daioncdn.net/ht-spor/ht-spor_1080p.m3u8?ex=0&sid=7vcjas3k9dur&app=d5539841-018b-48b4-80fe-8bac2ffc3d5e&ce=2",
+     "referrer": "",
+     "source": "topluluk",
+     "user_agent": ""
+    }
+   ]
+  },
+  {
+   "key": "fbtv",
+   "name": "FB TV",
+   "group": "DİĞER SPOR KANALLARI",
+   "logo": "https://i.imgur.com/pkQxiS0.png",
+   "referrer": "",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok-master",
+   "latency_ms": 732,
+   "url": "https://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8",
+   "user_agent": "",
+   "backups": []
+  },
+  {
+   "key": "sportstv",
+   "name": "Sports TV",
+   "group": "DİĞER SPOR KANALLARI",
+   "logo": "https://i.imgur.com/2rXglfH.png",
+   "referrer": "",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 482,
+   "url": "http://92.5.166.217:8087/bs1kutu",
+   "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)",
    "backups": []
   },
   {
@@ -231,7 +577,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 339,
+   "latency_ms": 229,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivea2.m3u8",
    "user_agent": "",
    "backups": []
@@ -245,7 +591,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 375,
+   "latency_ms": 299,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveas.m3u8",
    "user_agent": "",
    "backups": []
@@ -259,7 +605,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 349,
+   "latency_ms": 275,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveatv.m3u8",
    "user_agent": "",
    "backups": []
@@ -273,7 +619,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 94,
+   "latency_ms": 48,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivebs1.m3u8",
    "user_agent": "",
    "backups": []
@@ -287,7 +633,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 232,
+   "latency_ms": 171,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivebs2.m3u8",
    "user_agent": "",
    "backups": []
@@ -301,7 +647,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 60,
+   "latency_ms": 25,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8",
    "user_agent": "",
    "backups": []
@@ -315,7 +661,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 70,
+   "latency_ms": 23,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivebs5.m3u8",
    "user_agent": "",
    "backups": []
@@ -329,7 +675,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 406,
+   "latency_ms": 252,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivebsh.m3u8",
    "user_agent": "",
    "backups": []
@@ -343,7 +689,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 339,
+   "latency_ms": 265,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivecbcs.m3u8",
    "user_agent": "",
    "backups": []
@@ -357,7 +703,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 184,
+   "latency_ms": 126,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivees1.m3u8",
    "user_agent": "",
    "backups": []
@@ -371,7 +717,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 186,
+   "latency_ms": 121,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivees2.m3u8",
    "user_agent": "",
    "backups": []
@@ -385,7 +731,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 327,
+   "latency_ms": 223,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveexn.m3u8",
    "user_agent": "",
    "backups": []
@@ -399,7 +745,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 183,
+   "latency_ms": 62,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveexn1.m3u8",
    "user_agent": "",
    "backups": []
@@ -413,7 +759,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 321,
+   "latency_ms": 208,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveexn2.m3u8",
    "user_agent": "",
    "backups": []
@@ -427,7 +773,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 192,
+   "latency_ms": 226,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveexn3.m3u8",
    "user_agent": "",
    "backups": []
@@ -441,7 +787,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 356,
+   "latency_ms": 236,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveexn4.m3u8",
    "user_agent": "",
    "backups": []
@@ -455,7 +801,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 336,
+   "latency_ms": 273,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveexn7.m3u8",
    "user_agent": "",
    "backups": []
@@ -469,7 +815,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 361,
+   "latency_ms": 151,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveexn8.m3u8",
    "user_agent": "",
    "backups": []
@@ -483,7 +829,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 390,
+   "latency_ms": 255,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivefb.m3u8",
    "user_agent": "",
    "backups": []
@@ -497,7 +843,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 402,
+   "latency_ms": 215,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveht.m3u8",
    "user_agent": "",
    "backups": []
@@ -511,22 +857,8 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 199,
+   "latency_ms": 312,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamliveidm.m3u8",
-   "user_agent": "",
-   "backups": []
-  },
-  {
-   "key": "raw:androstreamlivenba",
-   "name": "androstreamlivenba",
-   "group": "DİĞER SPOR KANALLARI",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "netspor",
-   "verified": true,
-   "status": "ok",
-   "latency_ms": 365,
-   "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivenba.m3u8",
    "user_agent": "",
    "backups": []
   },
@@ -539,7 +871,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 221,
+   "latency_ms": 104,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivesm1.m3u8",
    "user_agent": "",
    "backups": []
@@ -553,7 +885,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 237,
+   "latency_ms": 113,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivesm2.m3u8",
    "user_agent": "",
    "backups": []
@@ -567,7 +899,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 346,
+   "latency_ms": 260,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivesptstv.m3u8",
    "user_agent": "",
    "backups": []
@@ -581,7 +913,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 28,
+   "latency_ms": 41,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8",
    "user_agent": "",
    "backups": []
@@ -595,7 +927,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 224,
+   "latency_ms": 53,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivess2.m3u8",
    "user_agent": "",
    "backups": []
@@ -609,50 +941,8 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 407,
+   "latency_ms": 229,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8",
-   "user_agent": "",
-   "backups": []
-  },
-  {
-   "key": "raw:androstreamlivetb2",
-   "name": "androstreamlivetb2",
-   "group": "DİĞER SPOR KANALLARI",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "netspor",
-   "verified": true,
-   "status": "ok",
-   "latency_ms": 208,
-   "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivetb2.m3u8",
-   "user_agent": "",
-   "backups": []
-  },
-  {
-   "key": "raw:androstreamlivetb3",
-   "name": "androstreamlivetb3",
-   "group": "DİĞER SPOR KANALLARI",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "netspor",
-   "verified": true,
-   "status": "ok",
-   "latency_ms": 362,
-   "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivetb3.m3u8",
-   "user_agent": "",
-   "backups": []
-  },
-  {
-   "key": "raw:androstreamlivetb5",
-   "name": "androstreamlivetb5",
-   "group": "DİĞER SPOR KANALLARI",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "netspor",
-   "verified": true,
-   "status": "ok",
-   "latency_ms": 337,
-   "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivetb5.m3u8",
    "user_agent": "",
    "backups": []
   },
@@ -665,7 +955,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 359,
+   "latency_ms": 205,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivetb6.m3u8",
    "user_agent": "",
    "backups": []
@@ -679,7 +969,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 371,
+   "latency_ms": 255,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivetb8.m3u8",
    "user_agent": "",
    "backups": []
@@ -693,22 +983,8 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 322,
+   "latency_ms": 305,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivetrt1.m3u8",
-   "user_agent": "",
-   "backups": []
-  },
-  {
-   "key": "raw:androstreamlivetrts",
-   "name": "androstreamlivetrts",
-   "group": "DİĞER SPOR KANALLARI",
-   "logo": "",
-   "referrer": "https://taraftariumizle.org/",
-   "source": "netspor",
-   "verified": true,
-   "status": "ok",
-   "latency_ms": 329,
-   "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivetrts.m3u8",
    "user_agent": "",
    "backups": []
   },
@@ -721,7 +997,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 333,
+   "latency_ms": 234,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivetrtsy.m3u8",
    "user_agent": "",
    "backups": []
@@ -735,7 +1011,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 393,
+   "latency_ms": 273,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivets.m3u8",
    "user_agent": "",
    "backups": []
@@ -749,7 +1025,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 214,
+   "latency_ms": 29,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivets1.m3u8",
    "user_agent": "",
    "backups": []
@@ -763,7 +1039,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 212,
+   "latency_ms": 61,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivets2.m3u8",
    "user_agent": "",
    "backups": []
@@ -777,7 +1053,7 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 242,
+   "latency_ms": 128,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivets4.m3u8",
    "user_agent": "",
    "backups": []
@@ -791,9 +1067,65 @@
    "source": "netspor",
    "verified": true,
    "status": "ok",
-   "latency_ms": 728,
+   "latency_ms": 223,
    "url": "https://andro.evrenesoglu101.click/checklist/androstreamlivetv85.m3u8",
    "user_agent": "",
+   "backups": []
+  },
+  {
+   "key": "raw:sports1hd",
+   "name": "Sports1 HD",
+   "group": "DİĞER SPOR KANALLARI",
+   "logo": "https://i.hizliresim.com/5zu8a0z.jpeg",
+   "referrer": "https://main.uxsyplayer425b9907af.click",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 187,
+   "url": "http://92.5.166.217:8087/bs1kutu",
+   "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)",
+   "backups": []
+  },
+  {
+   "key": "raw:webjustinsports",
+   "name": "Web JUSTINSPORTS",
+   "group": "DİĞER SPOR KANALLARI",
+   "logo": "https://i.hizliresim.com/95fovn8.png",
+   "referrer": "",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 214,
+   "url": "http://92.5.166.217:8087/beins1sd",
+   "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)",
+   "backups": []
+  },
+  {
+   "key": "raw:webtrgoals",
+   "name": "Web TRGOALS",
+   "group": "DİĞER SPOR KANALLARI",
+   "logo": "https://i.hizliresim.com/h8idt8o.jpg",
+   "referrer": "",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 867,
+   "url": "http://telif-atma-deathless-siker-adami-free-yayin.mywire.org/redom/packet/1.m3u8?v=aHR0cHM6Ly93d3cub2hhLnRvL29oYS10di9wbGF5LzIxMTM0NjIzOTg0M2RkZWRlOGZhYmM=",
+   "user_agent": "salam",
+   "backups": []
+  },
+  {
+   "key": "raw:webvarsports",
+   "name": "Web VARSPORTS",
+   "group": "DİĞER SPOR KANALLARI",
+   "logo": "https://i.hizliresim.com/3apwt19.jpeg",
+   "referrer": "",
+   "source": "topluluk",
+   "verified": true,
+   "status": "ok",
+   "latency_ms": 187,
+   "url": "http://92.5.166.217:8087/bs1hd",
+   "user_agent": "Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)",
    "backups": []
   }
  ]
