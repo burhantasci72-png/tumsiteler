@@ -1,6 +1,6 @@
 {
- "generated_at": "31.12.2026 16:34:08",
- "scraped": 2050,
+ "generated_at": "31.12.2026 22:21:37",
+ "scraped": 2073,
  "verified": 137,
  "published": 82,
  "families": {
@@ -9,13 +9,13 @@
   "mahsun": "m3u8 0/18 (https://mahsunsports.xyz/canli)",
   "netspor": "1/4 sunucu aktif",
   "andro": "1/2 sunucu aktif",
-  "netspor-kayit": "106",
+  "netspor-kayit": "129",
   "atom": "hasat: https://atomsportv521.top | aday: 19/19",
-  "taraftarium24": "domain-bulunamadi",
   "xsport": "domain-bulunamadi",
+  "taraftarium24": "domain-bulunamadi",
+  "pasizle": "m3u8 0/28 (https://golvar559.sbs)",
   "kulisbet": "m3u8 28/28 (https://kulistvnew13.com)",
   "inadina": "m3u8 28/28 (https://royaltv43.com)",
-  "pasizle": "m3u8 0/28 (https://golvar559.sbs)",
   "selcuk": "yayin-yok"
  },
  "by_source": {
@@ -36,7 +36,7 @@
    "ok": 0
   },
   "netspor": {
-   "total": 106,
+   "total": 129,
    "ok": 43
   },
   "seeds": {
@@ -53,17 +53,17 @@
   }
  },
  "failure_reasons": {
-  "not-a-stream": 867,
-  "http-403": 312,
-  "network-error": 272,
-  "http-502": 113,
-  "http-429": 96,
-  "http-404": 80,
+  "not-a-stream": 685,
+  "http-403": 355,
+  "network-error": 249,
+  "http-502": 188,
+  "http-429": 121,
+  "http-404": 103,
+  "http-503": 78,
   "not-hls": 56,
-  "http-401": 49,
+  "http-401": 43,
   "http-500": 38,
   "segment-http-404": 10,
-  "http-503": 10,
   "segment-error": 5,
   "segment-http-403": 3,
   "segment-http-401": 1,
@@ -84,7 +84,7 @@
    "not-hls": 28
   },
   "netspor": {
-   "http-404": 51,
+   "http-404": 74,
    "segment-http-404": 5,
    "http-503": 3,
    "segment-error": 2,
@@ -97,13 +97,13 @@
    "http-404": 27
   },
   "topluluk": {
-   "not-a-stream": 867,
-   "http-403": 312,
-   "network-error": 217,
-   "http-502": 113,
-   "http-429": 96,
-   "http-401": 49,
-   "http-503": 7,
+   "not-a-stream": 685,
+   "http-403": 355,
+   "network-error": 194,
+   "http-502": 188,
+   "http-429": 121,
+   "http-503": 75,
+   "http-401": 43,
    "segment-http-404": 4,
    "http-404": 2,
    "segment-error": 2,
