@@ -1,21 +1,21 @@
 {
- "generated_at": "30.12.2026 20:57:01",
- "scraped": 2166,
- "verified": 137,
- "published": 82,
+ "generated_at": "31.12.2026 01:26:44",
+ "scraped": 2089,
+ "verified": 134,
+ "published": 80,
  "families": {
   "seeds": "74 girdi",
   "topluluk": "2058 girdi",
   "mahsun": "m3u8 0/18 (https://mahsunsports.xyz/canli)",
   "netspor": "1/4 sunucu aktif",
   "andro": "1/2 sunucu aktif",
-  "netspor-kayit": "222",
+  "netspor-kayit": "145",
   "atom": "hasat: https://atomsportv521.top | aday: 19/19",
   "taraftarium24": "domain-bulunamadi",
   "xsport": "domain-bulunamadi",
   "pasizle": "m3u8 0/28 (https://golvar559.sbs)",
-  "inadina": "m3u8 28/28 (https://royaltv43.com)",
   "kulisbet": "m3u8 28/28 (https://kulistvnew13.com)",
+  "inadina": "m3u8 28/28 (https://royaltv43.com)",
   "selcuk": "yayin-yok"
  },
  "by_source": {
@@ -36,8 +36,8 @@
    "ok": 0
   },
   "netspor": {
-   "total": 222,
-   "ok": 43
+   "total": 145,
+   "ok": 42
   },
   "seeds": {
    "total": 55,
@@ -49,21 +49,21 @@
   },
   "topluluk": {
    "total": 1748,
-   "ok": 76
+   "ok": 74
   }
  },
  "failure_reasons": {
-  "not-a-stream": 819,
-  "http-403": 317,
-  "network-error": 298,
-  "http-404": 198,
-  "http-502": 141,
-  "http-429": 85,
-  "not-hls": 56,
-  "http-401": 46,
+  "not-a-stream": 771,
+  "network-error": 273,
+  "http-403": 233,
+  "http-502": 216,
+  "http-429": 120,
+  "http-404": 119,
+  "not-hls": 57,
+  "http-503": 57,
+  "http-401": 50,
   "http-500": 38,
-  "http-503": 11,
-  "segment-http-404": 10,
+  "segment-http-404": 11,
   "segment-error": 5,
   "segment-http-403": 3,
   "segment-http-401": 1,
@@ -84,8 +84,8 @@
    "not-hls": 28
   },
   "netspor": {
-   "http-404": 167,
-   "segment-http-404": 5,
+   "http-404": 90,
+   "segment-http-404": 6,
    "http-503": 3,
    "segment-error": 2,
    "segment-http-403": 2
@@ -97,16 +97,17 @@
    "http-404": 27
   },
   "topluluk": {
-   "not-a-stream": 819,
-   "http-403": 317,
-   "network-error": 243,
-   "http-502": 141,
-   "http-429": 85,
-   "http-401": 46,
-   "http-503": 8,
-   "http-404": 4,
+   "not-a-stream": 771,
+   "http-403": 233,
+   "network-error": 218,
+   "http-502": 216,
+   "http-429": 120,
+   "http-503": 54,
+   "http-401": 50,
    "segment-http-404": 4,
+   "http-404": 2,
    "segment-error": 2,
+   "not-hls": 1,
    "segment-http-401": 1,
    "segment-http-403": 1,
    "http-406": 1
