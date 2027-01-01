@@ -1,15 +1,15 @@
 {
- "generated_at": "01.01.2027 10:29:04",
- "scraped": 2060,
- "verified": 135,
- "published": 80,
+ "generated_at": "01.01.2027 18:23:44",
+ "scraped": 2059,
+ "verified": 131,
+ "published": 79,
  "families": {
   "seeds": "74 girdi",
   "topluluk": "2058 girdi",
   "mahsun": "m3u8 0/18 (https://mahsunsports.xyz/canli)",
   "netspor": "1/4 sunucu aktif",
   "andro": "1/2 sunucu aktif",
-  "netspor-kayit": "116",
+  "netspor-kayit": "115",
   "atom": "hasat: https://atomsportv521.top | aday: 19/19",
   "xsport": "domain-bulunamadi",
   "taraftarium24": "domain-bulunamadi",
@@ -21,7 +21,7 @@
  "by_source": {
   "andro": {
    "total": 20,
-   "ok": 18
+   "ok": 17
   },
   "atom": {
    "total": 38,
@@ -36,7 +36,7 @@
    "ok": 0
   },
   "netspor": {
-   "total": 116,
+   "total": 115,
    "ok": 42
   },
   "seeds": {
@@ -49,30 +49,30 @@
   },
   "topluluk": {
    "total": 1748,
-   "ok": 75
+   "ok": 72
   }
  },
  "failure_reasons": {
-  "not-a-stream": 761,
-  "http-403": 294,
-  "network-error": 285,
-  "http-502": 198,
-  "http-429": 119,
-  "http-404": 90,
+  "not-a-stream": 564,
+  "http-403": 506,
+  "network-error": 184,
+  "http-503": 180,
+  "http-429": 122,
+  "http-502": 113,
+  "http-404": 89,
   "not-hls": 56,
-  "http-401": 49,
+  "http-401": 50,
   "http-500": 38,
-  "http-503": 13,
-  "segment-http-404": 12,
+  "segment-http-404": 15,
   "segment-error": 5,
-  "segment-http-403": 3,
-  "segment-http-401": 1,
+  "segment-http-401": 3,
+  "segment-http-403": 2,
   "http-406": 1
  },
  "by_source_status": {
   "andro": {
-   "segment-error": 1,
-   "segment-http-404": 1
+   "segment-http-404": 2,
+   "segment-error": 1
   },
   "atom": {
    "http-500": 38
@@ -84,11 +84,11 @@
    "not-hls": 28
   },
   "netspor": {
-   "http-404": 61,
-   "segment-http-404": 6,
+   "http-404": 59,
+   "segment-http-404": 8,
    "http-503": 3,
    "segment-error": 2,
-   "segment-http-403": 2
+   "segment-http-403": 1
   },
   "seeds": {
    "network-error": 55
@@ -97,17 +97,17 @@
    "http-404": 27
   },
   "topluluk": {
-   "not-a-stream": 761,
-   "http-403": 294,
-   "network-error": 230,
-   "http-502": 198,
-   "http-429": 119,
-   "http-401": 49,
-   "http-503": 10,
+   "not-a-stream": 564,
+   "http-403": 506,
+   "http-503": 177,
+   "network-error": 129,
+   "http-429": 122,
+   "http-502": 113,
+   "http-401": 50,
    "segment-http-404": 5,
-   "http-404": 2,
+   "http-404": 3,
+   "segment-http-401": 3,
    "segment-error": 2,
-   "segment-http-401": 1,
    "segment-http-403": 1,
    "http-406": 1
   }
